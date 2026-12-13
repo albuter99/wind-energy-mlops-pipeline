@@ -1,186 +1,66 @@
 {
-  "latest_prediction": 0.6574140330006842,
-  "latest_target": 0.48052848672259507,
-  "latest_date": "2026-12-12 22:00:00+00:00",
-  "weather_summary": "Forecast conditions in Aalborg indicate a wind speed of 8.60 m/s, temperature of -3.70 °C, surface pressure of 1012.39 hPa, relative humidity of 84.00%, and precipitation of 0.00 mm. These forecast conditions are used to estimate next-hour theoretical wind energy output.",
+  "latest_prediction": 0.99,
+  "latest_target": 1.0,
+  "latest_date": "2026-12-13 10:00:00+00:00",
+  "weather_summary": "Forecast conditions in Aalborg indicate a wind speed of 20.94 m/s, temperature of -0.85 °C, surface pressure of 1007.51 hPa, relative humidity of 85.00%, and precipitation of 0.00 mm. These forecast conditions are used to estimate next-hour theoretical wind energy output.",
   "recommendation": "Activate the turbines. Conditions are within the operating range and predicted theoretical energy is sufficient.",
   "recommendation_level": "success",
-  "last_updated": "2026-12-12T22:41:32.213852+01:00",
-  "next_full_hour": "2026-12-12T23:00:00+01:00",
+  "last_updated": "2026-12-13T10:28:04.301267+01:00",
+  "next_full_hour": "2026-12-13T11:00:00+01:00",
   "historical": [
     {
-      "date": "2026-12-11 23:00:00+00:00",
-      "predicted_energy_next_hour": 0.7330019496116478,
-      "target_energy_next_hour": 0.1486119878028699
-    },
-    {
-      "date": "2026-12-12 00:00:00+00:00",
-      "predicted_energy_next_hour": 0.5266957716714166,
-      "target_energy_next_hour": 0.44631215758363985
-    },
-    {
-      "date": "2026-12-12 01:00:00+00:00",
-      "predicted_energy_next_hour": 0.5686607865723843,
-      "target_energy_next_hour": 1.0
-    },
-    {
-      "date": "2026-12-12 02:00:00+00:00",
-      "predicted_energy_next_hour": 0.9699636473956802,
-      "target_energy_next_hour": 0.9117690936722527
-    },
-    {
-      "date": "2026-12-12 03:00:00+00:00",
-      "predicted_energy_next_hour": 0.6293398597755554,
-      "target_energy_next_hour": 0.9011011979131205
-    },
-    {
-      "date": "2026-12-12 04:00:00+00:00",
-      "predicted_energy_next_hour": 0.896281139371317,
-      "target_energy_next_hour": 1.0
-    },
-    {
-      "date": "2026-12-12 05:00:00+00:00",
-      "predicted_energy_next_hour": 1.0,
-      "target_energy_next_hour": 1.0
-    },
-    {
-      "date": "2026-12-12 06:00:00+00:00",
-      "predicted_energy_next_hour": 0.9853981560296936,
-      "target_energy_next_hour": 1.0
-    },
-    {
-      "date": "2026-12-12 07:00:00+00:00",
-      "predicted_energy_next_hour": 0.9974482594589957,
-      "target_energy_next_hour": 1.0
-    },
-    {
-      "date": "2026-12-12 08:00:00+00:00",
-      "predicted_energy_next_hour": 1.0,
-      "target_energy_next_hour": 1.0
-    },
-    {
-      "date": "2026-12-12 09:00:00+00:00",
-      "predicted_energy_next_hour": 0.97,
-      "target_energy_next_hour": 1.0
-    },
-    {
-      "date": "2026-12-12 10:00:00+00:00",
-      "predicted_energy_next_hour": 0.9632855851688773,
-      "target_energy_next_hour": 1.0
-    },
-    {
-      "date": "2026-12-12 11:00:00+00:00",
-      "predicted_energy_next_hour": 0.8674067384395358,
-      "target_energy_next_hour": 1.0
-    },
-    {
-      "date": "2026-12-12 12:00:00+00:00",
-      "predicted_energy_next_hour": 0.9932855851688772,
-      "target_energy_next_hour": 1.0
-    },
-    {
-      "date": "2026-12-12 13:00:00+00:00",
-      "predicted_energy_next_hour": 0.8270552484571031,
-      "target_energy_next_hour": 0.5622264972745441
-    },
-    {
-      "date": "2026-12-12 14:00:00+00:00",
-      "predicted_energy_next_hour": 0.4122833766472967,
-      "target_energy_next_hour": 0.5184193898343944
-    },
-    {
-      "date": "2026-12-12 15:00:00+00:00",
-      "predicted_energy_next_hour": 0.4188571456660633,
-      "target_energy_next_hour": 0.4058959111620228
-    },
-    {
-      "date": "2026-12-12 16:00:00+00:00",
-      "predicted_energy_next_hour": 0.380968995806269,
-      "target_energy_next_hour": 0.1302693562071831
-    },
-    {
-      "date": "2026-12-12 17:00:00+00:00",
-      "predicted_energy_next_hour": 0.3576615282821249,
-      "target_energy_next_hour": 0.020523904684578313
-    },
-    {
-      "date": "2026-12-12 18:00:00+00:00",
-      "predicted_energy_next_hour": 0.14633647837999425,
-      "target_energy_next_hour": 0.21900095141386322
-    },
-    {
-      "date": "2026-12-12 19:00:00+00:00",
-      "predicted_energy_next_hour": 0.6289923533803716,
-      "target_energy_next_hour": 0.6532954395726202
-    },
-    {
-      "date": "2026-12-12 20:00:00+00:00",
-      "predicted_energy_next_hour": 0.7200404382287209,
-      "target_energy_next_hour": 0.1074142056896676
-    },
-    {
-      "date": "2026-12-12 21:00:00+00:00",
-      "predicted_energy_next_hour": 0.4498948484768341,
-      "target_energy_next_hour": 0.24139550969085574
-    },
-    {
-      "date": "2026-12-12 22:00:00+00:00",
-      "predicted_energy_next_hour": 0.6574140330006842,
-      "target_energy_next_hour": 0.48052848672259507
-    },
-    {
       "date": "2026-12-12 23:00:00+00:00",
-      "predicted_energy_next_hour": 0.6227992505116456,
-      "target_energy_next_hour": 0.9465939877052275
+      "predicted_energy_next_hour": 0.9188173201196029,
+      "target_energy_next_hour": 1.0
     },
     {
       "date": "2026-12-13 00:00:00+00:00",
-      "predicted_energy_next_hour": 0.8035624476100165,
+      "predicted_energy_next_hour": 0.9588537171988714,
       "target_energy_next_hour": 1.0
     },
     {
       "date": "2026-12-13 01:00:00+00:00",
-      "predicted_energy_next_hour": 0.9945933037482777,
+      "predicted_energy_next_hour": 1.0,
       "target_energy_next_hour": 1.0
     },
     {
       "date": "2026-12-13 02:00:00+00:00",
-      "predicted_energy_next_hour": 0.86,
+      "predicted_energy_next_hour": 1.0,
       "target_energy_next_hour": 1.0
     },
     {
       "date": "2026-12-13 03:00:00+00:00",
-      "predicted_energy_next_hour": 0.61,
+      "predicted_energy_next_hour": 1.0,
       "target_energy_next_hour": 1.0
     },
     {
       "date": "2026-12-13 04:00:00+00:00",
-      "predicted_energy_next_hour": 0.21,
+      "predicted_energy_next_hour": 1.0,
       "target_energy_next_hour": 1.0
     },
     {
       "date": "2026-12-13 05:00:00+00:00",
-      "predicted_energy_next_hour": 0.38,
+      "predicted_energy_next_hour": 0.96,
       "target_energy_next_hour": 1.0
     },
     {
       "date": "2026-12-13 06:00:00+00:00",
-      "predicted_energy_next_hour": 0.4,
-      "target_energy_next_hour": 0.0
+      "predicted_energy_next_hour": 0.61,
+      "target_energy_next_hour": 1.0
     },
     {
       "date": "2026-12-13 07:00:00+00:00",
-      "predicted_energy_next_hour": 0.55,
+      "predicted_energy_next_hour": 0.7,
       "target_energy_next_hour": 1.0
     },
     {
       "date": "2026-12-13 08:00:00+00:00",
-      "predicted_energy_next_hour": 0.94,
+      "predicted_energy_next_hour": 0.51,
       "target_energy_next_hour": 1.0
     },
     {
       "date": "2026-12-13 09:00:00+00:00",
-      "predicted_energy_next_hour": 0.92,
+      "predicted_energy_next_hour": 0.18,
       "target_energy_next_hour": 1.0
     },
     {
@@ -190,22 +70,22 @@
     },
     {
       "date": "2026-12-13 11:00:00+00:00",
-      "predicted_energy_next_hour": 0.94,
+      "predicted_energy_next_hour": 0.95,
       "target_energy_next_hour": 1.0
     },
     {
       "date": "2026-12-13 12:00:00+00:00",
-      "predicted_energy_next_hour": 1.0,
+      "predicted_energy_next_hour": 0.98,
       "target_energy_next_hour": 1.0
     },
     {
       "date": "2026-12-13 13:00:00+00:00",
-      "predicted_energy_next_hour": 1.0,
+      "predicted_energy_next_hour": 0.98,
       "target_energy_next_hour": 1.0
     },
     {
       "date": "2026-12-13 14:00:00+00:00",
-      "predicted_energy_next_hour": 1.0,
+      "predicted_energy_next_hour": 0.98,
       "target_energy_next_hour": 1.0
     },
     {
@@ -220,157 +100,157 @@
     },
     {
       "date": "2026-12-13 17:00:00+00:00",
-      "predicted_energy_next_hour": 0.848305725906595,
-      "target_energy_next_hour": 0.34491160027527556
+      "predicted_energy_next_hour": 0.8851861406429868,
+      "target_energy_next_hour": 0.8860102624734397
     },
     {
       "date": "2026-12-13 18:00:00+00:00",
-      "predicted_energy_next_hour": 0.5700754050650592,
-      "target_energy_next_hour": 0.02336335004565395
+      "predicted_energy_next_hour": 0.7889801402734845,
+      "target_energy_next_hour": 0.20828191666809204
     },
     {
       "date": "2026-12-13 19:00:00+00:00",
-      "predicted_energy_next_hour": 0.3365620295451264,
-      "target_energy_next_hour": 0.013879745163218117
+      "predicted_energy_next_hour": 0.49061519895100736,
+      "target_energy_next_hour": 0.10175265108679665
     },
     {
       "date": "2026-12-13 20:00:00+00:00",
-      "predicted_energy_next_hour": 0.3008320075033762,
-      "target_energy_next_hour": 0.0009849276986136342
+      "predicted_energy_next_hour": 0.4780436933663318,
+      "target_energy_next_hour": 0.03473802155912515
     },
     {
       "date": "2026-12-13 21:00:00+00:00",
-      "predicted_energy_next_hour": 0.2540623461412332,
-      "target_energy_next_hour": 0.0
+      "predicted_energy_next_hour": 0.29868025456529834,
+      "target_energy_next_hour": 0.014226311889169667
     },
     {
       "date": "2026-12-13 22:00:00+00:00",
-      "predicted_energy_next_hour": 0.29049253993444507,
+      "predicted_energy_next_hour": 0.2990953792805133,
       "target_energy_next_hour": 0.0
     },
     {
       "date": "2026-12-13 23:00:00+00:00",
-      "predicted_energy_next_hour": 0.29150756506222775,
-      "target_energy_next_hour": 0.0008838745837217264
+      "predicted_energy_next_hour": 0.3140926627535476,
+      "target_energy_next_hour": 0.0
     },
     {
       "date": "2026-12-14 00:00:00+00:00",
-      "predicted_energy_next_hour": 0.19296305592168062,
-      "target_energy_next_hour": 0.04248768384345832
+      "predicted_energy_next_hour": 0.15582365721096292,
+      "target_energy_next_hour": 3.591053627539246e-07
     },
     {
       "date": "2026-12-14 01:00:00+00:00",
-      "predicted_energy_next_hour": 0.2222695645378203,
-      "target_energy_next_hour": 0.20205315125632578
+      "predicted_energy_next_hour": 0.1362846904274594,
+      "target_energy_next_hour": 0.013368331078185467
     },
     {
       "date": "2026-12-14 02:00:00+00:00",
-      "predicted_energy_next_hour": 0.6097910469510339,
-      "target_energy_next_hour": 0.14273696914321665
+      "predicted_energy_next_hour": 0.12603063664273198,
+      "target_energy_next_hour": 0.016462978624318253
     },
     {
       "date": "2026-12-14 03:00:00+00:00",
-      "predicted_energy_next_hour": 0.3941045449412963,
-      "target_energy_next_hour": 0.20333481463819078
+      "predicted_energy_next_hour": 0.1311496015716079,
+      "target_energy_next_hour": 0.06434841702394808
     },
     {
       "date": "2026-12-14 04:00:00+00:00",
-      "predicted_energy_next_hour": 0.5662395624237042,
-      "target_energy_next_hour": 0.4067694624335785
+      "predicted_energy_next_hour": 0.27472037666697063,
+      "target_energy_next_hour": 0.24139550969085574
     },
     {
       "date": "2026-12-14 05:00:00+00:00",
-      "predicted_energy_next_hour": 0.6651130305421333,
-      "target_energy_next_hour": 1.0
+      "predicted_energy_next_hour": 0.679368687703428,
+      "target_energy_next_hour": 0.4481338447769564
     },
     {
       "date": "2026-12-14 06:00:00+00:00",
-      "predicted_energy_next_hour": 0.8380352204422478,
+      "predicted_energy_next_hour": 0.6389959087826721,
       "target_energy_next_hour": 1.0
     },
     {
       "date": "2026-12-14 07:00:00+00:00",
-      "predicted_energy_next_hour": 0.9317620190049068,
+      "predicted_energy_next_hour": 0.8586637790574266,
       "target_energy_next_hour": 1.0
     },
     {
       "date": "2026-12-14 08:00:00+00:00",
-      "predicted_energy_next_hour": 0.9306762992424907,
+      "predicted_energy_next_hour": 0.9709688894808822,
       "target_energy_next_hour": 1.0
     },
     {
       "date": "2026-12-14 09:00:00+00:00",
-      "predicted_energy_next_hour": 0.8906762992424908,
+      "predicted_energy_next_hour": 0.9961937778961765,
       "target_energy_next_hour": 1.0
     },
     {
       "date": "2026-12-14 10:00:00+00:00",
-      "predicted_energy_next_hour": 0.7106762992424908,
-      "target_energy_next_hour": 1.0
+      "predicted_energy_next_hour": 1.0,
+      "target_energy_next_hour": 0.0
     },
     {
       "date": "2026-12-14 11:00:00+00:00",
-      "predicted_energy_next_hour": 0.9206762992424907,
+      "predicted_energy_next_hour": 0.24,
       "target_energy_next_hour": 1.0
     },
     {
       "date": "2026-12-14 12:00:00+00:00",
-      "predicted_energy_next_hour": 0.9233104137301293,
+      "predicted_energy_next_hour": 0.45,
       "target_energy_next_hour": 1.0
     },
     {
       "date": "2026-12-14 13:00:00+00:00",
-      "predicted_energy_next_hour": 0.9533104137301294,
+      "predicted_energy_next_hour": 0.94,
       "target_energy_next_hour": 1.0
     },
     {
       "date": "2026-12-14 14:00:00+00:00",
-      "predicted_energy_next_hour": 0.31,
+      "predicted_energy_next_hour": 0.75,
       "target_energy_next_hour": 0.0
     },
     {
       "date": "2026-12-14 15:00:00+00:00",
-      "predicted_energy_next_hour": 0.19,
+      "predicted_energy_next_hour": 0.3,
       "target_energy_next_hour": 0.0
     },
     {
       "date": "2026-12-14 16:00:00+00:00",
-      "predicted_energy_next_hour": 0.21,
+      "predicted_energy_next_hour": 0.2,
       "target_energy_next_hour": 0.0
     },
     {
       "date": "2026-12-14 17:00:00+00:00",
-      "predicted_energy_next_hour": 0.15,
+      "predicted_energy_next_hour": 0.27,
       "target_energy_next_hour": 0.0
     },
     {
       "date": "2026-12-14 18:00:00+00:00",
-      "predicted_energy_next_hour": 0.18,
+      "predicted_energy_next_hour": 0.21,
       "target_energy_next_hour": 0.0
     },
     {
       "date": "2026-12-14 19:00:00+00:00",
-      "predicted_energy_next_hour": 0.15,
+      "predicted_energy_next_hour": 0.28,
       "target_energy_next_hour": 0.0
     },
     {
       "date": "2026-12-14 20:00:00+00:00",
-      "predicted_energy_next_hour": 0.16,
+      "predicted_energy_next_hour": 0.24,
       "target_energy_next_hour": 0.0
     },
     {
       "date": "2026-12-14 21:00:00+00:00",
-      "predicted_energy_next_hour": 0.14,
+      "predicted_energy_next_hour": 0.17,
       "target_energy_next_hour": 0.0
     },
     {
       "date": "2026-12-14 22:00:00+00:00",
-      "predicted_energy_next_hour": 0.18,
+      "predicted_energy_next_hour": 0.08,
       "target_energy_next_hour": 0.0
     },
     {
       "date": "2026-12-14 23:00:00+00:00",
-      "predicted_energy_next_hour": 0.11,
+      "predicted_energy_next_hour": 0.06,
       "target_energy_next_hour": 0.0
     },
     {
@@ -380,42 +260,42 @@
     },
     {
       "date": "2026-12-15 01:00:00+00:00",
-      "predicted_energy_next_hour": 0.18,
-      "target_energy_next_hour": 0.0
+      "predicted_energy_next_hour": 0.55,
+      "target_energy_next_hour": 1.0
     },
     {
       "date": "2026-12-15 02:00:00+00:00",
-      "predicted_energy_next_hour": 0.6,
-      "target_energy_next_hour": 0.0
+      "predicted_energy_next_hour": 0.4,
+      "target_energy_next_hour": 1.0
     },
     {
       "date": "2026-12-15 03:00:00+00:00",
-      "predicted_energy_next_hour": 0.49,
-      "target_energy_next_hour": 0.0
+      "predicted_energy_next_hour": 0.6059119296865155,
+      "target_energy_next_hour": 1.0
     },
     {
       "date": "2026-12-15 04:00:00+00:00",
-      "predicted_energy_next_hour": 0.38,
+      "predicted_energy_next_hour": 0.2,
       "target_energy_next_hour": 0.0
     },
     {
       "date": "2026-12-15 05:00:00+00:00",
-      "predicted_energy_next_hour": 0.23,
+      "predicted_energy_next_hour": 0.19,
       "target_energy_next_hour": 0.0
     },
     {
       "date": "2026-12-15 06:00:00+00:00",
-      "predicted_energy_next_hour": 0.22,
+      "predicted_energy_next_hour": 0.13,
       "target_energy_next_hour": 0.0
     },
     {
       "date": "2026-12-15 07:00:00+00:00",
-      "predicted_energy_next_hour": 0.09,
+      "predicted_energy_next_hour": 0.14,
       "target_energy_next_hour": 0.0
     },
     {
       "date": "2026-12-15 08:00:00+00:00",
-      "predicted_energy_next_hour": 0.12,
+      "predicted_energy_next_hour": 0.08,
       "target_energy_next_hour": 0.0
     },
     {
@@ -425,57 +305,57 @@
     },
     {
       "date": "2026-12-15 10:00:00+00:00",
-      "predicted_energy_next_hour": 0.18,
+      "predicted_energy_next_hour": 0.07,
       "target_energy_next_hour": 0.0
     },
     {
       "date": "2026-12-15 11:00:00+00:00",
-      "predicted_energy_next_hour": 0.11,
+      "predicted_energy_next_hour": 0.05,
       "target_energy_next_hour": 0.0
     },
     {
       "date": "2026-12-15 12:00:00+00:00",
-      "predicted_energy_next_hour": 0.13,
+      "predicted_energy_next_hour": 0.05,
       "target_energy_next_hour": 0.0
     },
     {
       "date": "2026-12-15 13:00:00+00:00",
-      "predicted_energy_next_hour": 0.15,
+      "predicted_energy_next_hour": 0.08,
       "target_energy_next_hour": 0.0
     },
     {
       "date": "2026-12-15 14:00:00+00:00",
-      "predicted_energy_next_hour": 0.15,
+      "predicted_energy_next_hour": 0.08,
       "target_energy_next_hour": 0.0
     },
     {
       "date": "2026-12-15 15:00:00+00:00",
-      "predicted_energy_next_hour": 0.13,
-      "target_energy_next_hour": 0.0
-    },
-    {
-      "date": "2026-12-15 16:00:00+00:00",
-      "predicted_energy_next_hour": 0.09,
-      "target_energy_next_hour": 0.0
-    },
-    {
-      "date": "2026-12-15 17:00:00+00:00",
-      "predicted_energy_next_hour": 0.15,
-      "target_energy_next_hour": 0.0
-    },
-    {
-      "date": "2026-12-15 18:00:00+00:00",
       "predicted_energy_next_hour": 0.12,
       "target_energy_next_hour": 0.0
     },
     {
-      "date": "2026-12-15 19:00:00+00:00",
-      "predicted_energy_next_hour": 0.06,
+      "date": "2026-12-15 16:00:00+00:00",
+      "predicted_energy_next_hour": 0.11,
       "target_energy_next_hour": 0.0
     },
     {
+      "date": "2026-12-15 17:00:00+00:00",
+      "predicted_energy_next_hour": 0.13,
+      "target_energy_next_hour": 0.0
+    },
+    {
+      "date": "2026-12-15 18:00:00+00:00",
+      "predicted_energy_next_hour": 0.1,
+      "target_energy_next_hour": 1.0
+    },
+    {
+      "date": "2026-12-15 19:00:00+00:00",
+      "predicted_energy_next_hour": 0.6,
+      "target_energy_next_hour": 1.0
+    },
+    {
       "date": "2026-12-15 20:00:00+00:00",
-      "predicted_energy_next_hour": 0.06,
+      "predicted_energy_next_hour": 0.64,
       "target_energy_next_hour": 1.0
     },
     {
@@ -485,27 +365,27 @@
     },
     {
       "date": "2026-12-15 22:00:00+00:00",
-      "predicted_energy_next_hour": 0.75,
+      "predicted_energy_next_hour": 0.34,
       "target_energy_next_hour": 1.0
     },
     {
       "date": "2026-12-15 23:00:00+00:00",
-      "predicted_energy_next_hour": 0.39,
+      "predicted_energy_next_hour": 0.61,
       "target_energy_next_hour": 0.0
     },
     {
       "date": "2026-12-16 00:00:00+00:00",
-      "predicted_energy_next_hour": 0.36,
+      "predicted_energy_next_hour": 0.28,
       "target_energy_next_hour": 0.0
     },
     {
       "date": "2026-12-16 01:00:00+00:00",
-      "predicted_energy_next_hour": 0.1,
+      "predicted_energy_next_hour": 0.19,
       "target_energy_next_hour": 0.0
     },
     {
       "date": "2026-12-16 02:00:00+00:00",
-      "predicted_energy_next_hour": 0.11,
+      "predicted_energy_next_hour": 0.15,
       "target_energy_next_hour": 0.0
     },
     {
@@ -515,62 +395,62 @@
     },
     {
       "date": "2026-12-16 04:00:00+00:00",
-      "predicted_energy_next_hour": 0.14,
-      "target_energy_next_hour": 0.0
-    },
-    {
-      "date": "2026-12-16 05:00:00+00:00",
-      "predicted_energy_next_hour": 0.1,
-      "target_energy_next_hour": 0.0
-    },
-    {
-      "date": "2026-12-16 06:00:00+00:00",
-      "predicted_energy_next_hour": 0.09,
-      "target_energy_next_hour": 0.0
-    },
-    {
-      "date": "2026-12-16 07:00:00+00:00",
-      "predicted_energy_next_hour": 0.08,
-      "target_energy_next_hour": 0.0
-    },
-    {
-      "date": "2026-12-16 08:00:00+00:00",
-      "predicted_energy_next_hour": 0.09,
-      "target_energy_next_hour": 0.0
-    },
-    {
-      "date": "2026-12-16 09:00:00+00:00",
       "predicted_energy_next_hour": 0.07,
       "target_energy_next_hour": 0.0
     },
     {
+      "date": "2026-12-16 05:00:00+00:00",
+      "predicted_energy_next_hour": 0.03,
+      "target_energy_next_hour": 0.0
+    },
+    {
+      "date": "2026-12-16 06:00:00+00:00",
+      "predicted_energy_next_hour": 0.03,
+      "target_energy_next_hour": 0.0
+    },
+    {
+      "date": "2026-12-16 07:00:00+00:00",
+      "predicted_energy_next_hour": 0.03,
+      "target_energy_next_hour": 0.0
+    },
+    {
+      "date": "2026-12-16 08:00:00+00:00",
+      "predicted_energy_next_hour": 0.03,
+      "target_energy_next_hour": 0.0
+    },
+    {
+      "date": "2026-12-16 09:00:00+00:00",
+      "predicted_energy_next_hour": 0.03,
+      "target_energy_next_hour": 0.0
+    },
+    {
       "date": "2026-12-16 10:00:00+00:00",
-      "predicted_energy_next_hour": 0.06,
+      "predicted_energy_next_hour": 0.04,
       "target_energy_next_hour": 0.0
     },
     {
       "date": "2026-12-16 11:00:00+00:00",
-      "predicted_energy_next_hour": 0.05,
+      "predicted_energy_next_hour": 0.04,
       "target_energy_next_hour": 0.0
     },
     {
       "date": "2026-12-16 12:00:00+00:00",
-      "predicted_energy_next_hour": 0.05,
+      "predicted_energy_next_hour": 0.01,
       "target_energy_next_hour": 0.0
     },
     {
       "date": "2026-12-16 13:00:00+00:00",
-      "predicted_energy_next_hour": 0.05,
+      "predicted_energy_next_hour": 0.01,
       "target_energy_next_hour": 0.0
     },
     {
       "date": "2026-12-16 14:00:00+00:00",
-      "predicted_energy_next_hour": 0.05,
+      "predicted_energy_next_hour": 0.0,
       "target_energy_next_hour": 0.0
     },
     {
       "date": "2026-12-16 15:00:00+00:00",
-      "predicted_energy_next_hour": 0.05,
+      "predicted_energy_next_hour": 0.0,
       "target_energy_next_hour": 0.0
     },
     {
@@ -620,37 +500,37 @@
     },
     {
       "date": "2026-12-17 01:00:00+00:00",
-      "predicted_energy_next_hour": 0.01,
-      "target_energy_next_hour": 0.0
-    },
-    {
-      "date": "2026-12-17 02:00:00+00:00",
-      "predicted_energy_next_hour": 0.01,
-      "target_energy_next_hour": 0.0
-    },
-    {
-      "date": "2026-12-17 03:00:00+00:00",
-      "predicted_energy_next_hour": 0.09,
-      "target_energy_next_hour": 0.0
-    },
-    {
-      "date": "2026-12-17 04:00:00+00:00",
-      "predicted_energy_next_hour": 0.03,
-      "target_energy_next_hour": 0.0
-    },
-    {
-      "date": "2026-12-17 05:00:00+00:00",
-      "predicted_energy_next_hour": 0.02,
-      "target_energy_next_hour": 0.0
-    },
-    {
-      "date": "2026-12-17 06:00:00+00:00",
       "predicted_energy_next_hour": 0.0,
       "target_energy_next_hour": 0.0
     },
     {
+      "date": "2026-12-17 02:00:00+00:00",
+      "predicted_energy_next_hour": 0.0,
+      "target_energy_next_hour": 0.0
+    },
+    {
+      "date": "2026-12-17 03:00:00+00:00",
+      "predicted_energy_next_hour": 0.0,
+      "target_energy_next_hour": 0.0
+    },
+    {
+      "date": "2026-12-17 04:00:00+00:00",
+      "predicted_energy_next_hour": 0.0,
+      "target_energy_next_hour": 0.0
+    },
+    {
+      "date": "2026-12-17 05:00:00+00:00",
+      "predicted_energy_next_hour": 0.0,
+      "target_energy_next_hour": 0.0
+    },
+    {
+      "date": "2026-12-17 06:00:00+00:00",
+      "predicted_energy_next_hour": 0.04,
+      "target_energy_next_hour": 0.0
+    },
+    {
       "date": "2026-12-17 07:00:00+00:00",
-      "predicted_energy_next_hour": 0.01,
+      "predicted_energy_next_hour": 0.03,
       "target_energy_next_hour": 0.0
     },
     {
@@ -670,12 +550,12 @@
     },
     {
       "date": "2026-12-17 11:00:00+00:00",
-      "predicted_energy_next_hour": 0.01,
+      "predicted_energy_next_hour": 0.0,
       "target_energy_next_hour": 0.0
     },
     {
       "date": "2026-12-17 12:00:00+00:00",
-      "predicted_energy_next_hour": 0.07,
+      "predicted_energy_next_hour": 0.0,
       "target_energy_next_hour": 0.0
     },
     {
@@ -695,17 +575,17 @@
     },
     {
       "date": "2026-12-17 16:00:00+00:00",
-      "predicted_energy_next_hour": 0.01,
+      "predicted_energy_next_hour": 0.0,
       "target_energy_next_hour": 0.0
     },
     {
       "date": "2026-12-17 17:00:00+00:00",
-      "predicted_energy_next_hour": 0.02,
+      "predicted_energy_next_hour": 0.0,
       "target_energy_next_hour": 0.0
     },
     {
       "date": "2026-12-17 18:00:00+00:00",
-      "predicted_energy_next_hour": 0.01,
+      "predicted_energy_next_hour": 0.0,
       "target_energy_next_hour": 0.0
     },
     {
@@ -842,69 +722,129 @@
       "date": "2026-12-18 21:00:00+00:00",
       "predicted_energy_next_hour": 0.0,
       "target_energy_next_hour": 0.0
-    }
-  ],
-  "forecast": [
-    {
-      "date": "2026-12-12 22:00:00+00:00",
-      "predicted_energy_next_hour": 0.6574140330006842,
-      "target_energy_next_hour": 0.48052848672259507
     },
     {
-      "date": "2026-12-12 23:00:00+00:00",
-      "predicted_energy_next_hour": 0.6227992505116456,
-      "target_energy_next_hour": 0.9465939877052275
-    },
-    {
-      "date": "2026-12-13 00:00:00+00:00",
-      "predicted_energy_next_hour": 0.8035624476100165,
-      "target_energy_next_hour": 1.0
-    },
-    {
-      "date": "2026-12-13 01:00:00+00:00",
-      "predicted_energy_next_hour": 0.9945933037482777,
-      "target_energy_next_hour": 1.0
-    },
-    {
-      "date": "2026-12-13 02:00:00+00:00",
-      "predicted_energy_next_hour": 0.86,
-      "target_energy_next_hour": 1.0
-    },
-    {
-      "date": "2026-12-13 03:00:00+00:00",
-      "predicted_energy_next_hour": 0.61,
-      "target_energy_next_hour": 1.0
-    },
-    {
-      "date": "2026-12-13 04:00:00+00:00",
-      "predicted_energy_next_hour": 0.21,
-      "target_energy_next_hour": 1.0
-    },
-    {
-      "date": "2026-12-13 05:00:00+00:00",
-      "predicted_energy_next_hour": 0.38,
-      "target_energy_next_hour": 1.0
-    },
-    {
-      "date": "2026-12-13 06:00:00+00:00",
-      "predicted_energy_next_hour": 0.4,
+      "date": "2026-12-18 22:00:00+00:00",
+      "predicted_energy_next_hour": 0.63,
       "target_energy_next_hour": 0.0
     },
     {
-      "date": "2026-12-13 07:00:00+00:00",
-      "predicted_energy_next_hour": 0.55,
+      "date": "2026-12-18 23:00:00+00:00",
+      "predicted_energy_next_hour": 0.57,
       "target_energy_next_hour": 1.0
     },
     {
-      "date": "2026-12-13 08:00:00+00:00",
-      "predicted_energy_next_hour": 0.94,
+      "date": "2026-12-19 00:00:00+00:00",
+      "predicted_energy_next_hour": 0.56,
       "target_energy_next_hour": 1.0
     },
     {
-      "date": "2026-12-13 09:00:00+00:00",
-      "predicted_energy_next_hour": 0.92,
+      "date": "2026-12-19 01:00:00+00:00",
+      "predicted_energy_next_hour": 0.51,
       "target_energy_next_hour": 1.0
     },
+    {
+      "date": "2026-12-19 02:00:00+00:00",
+      "predicted_energy_next_hour": 0.51,
+      "target_energy_next_hour": 1.0
+    },
+    {
+      "date": "2026-12-19 03:00:00+00:00",
+      "predicted_energy_next_hour": 0.47,
+      "target_energy_next_hour": 1.0
+    },
+    {
+      "date": "2026-12-19 04:00:00+00:00",
+      "predicted_energy_next_hour": 0.48,
+      "target_energy_next_hour": 0.0
+    },
+    {
+      "date": "2026-12-19 05:00:00+00:00",
+      "predicted_energy_next_hour": 0.46,
+      "target_energy_next_hour": 0.0
+    },
+    {
+      "date": "2026-12-19 06:00:00+00:00",
+      "predicted_energy_next_hour": 0.14,
+      "target_energy_next_hour": 0.0
+    },
+    {
+      "date": "2026-12-19 07:00:00+00:00",
+      "predicted_energy_next_hour": 0.12,
+      "target_energy_next_hour": 0.0
+    },
+    {
+      "date": "2026-12-19 08:00:00+00:00",
+      "predicted_energy_next_hour": 0.06,
+      "target_energy_next_hour": 0.0
+    },
+    {
+      "date": "2026-12-19 09:00:00+00:00",
+      "predicted_energy_next_hour": 0.09,
+      "target_energy_next_hour": 0.0
+    },
+    {
+      "date": "2026-12-19 10:00:00+00:00",
+      "predicted_energy_next_hour": 0.08,
+      "target_energy_next_hour": 0.0
+    },
+    {
+      "date": "2026-12-19 11:00:00+00:00",
+      "predicted_energy_next_hour": 0.11,
+      "target_energy_next_hour": 0.0
+    },
+    {
+      "date": "2026-12-19 12:00:00+00:00",
+      "predicted_energy_next_hour": 0.1,
+      "target_energy_next_hour": 0.0
+    },
+    {
+      "date": "2026-12-19 13:00:00+00:00",
+      "predicted_energy_next_hour": 0.06,
+      "target_energy_next_hour": 0.0
+    },
+    {
+      "date": "2026-12-19 14:00:00+00:00",
+      "predicted_energy_next_hour": 0.03,
+      "target_energy_next_hour": 0.0
+    },
+    {
+      "date": "2026-12-19 15:00:00+00:00",
+      "predicted_energy_next_hour": 0.05,
+      "target_energy_next_hour": 0.0
+    },
+    {
+      "date": "2026-12-19 16:00:00+00:00",
+      "predicted_energy_next_hour": 0.05,
+      "target_energy_next_hour": 0.0
+    },
+    {
+      "date": "2026-12-19 17:00:00+00:00",
+      "predicted_energy_next_hour": 0.06,
+      "target_energy_next_hour": 0.0
+    },
+    {
+      "date": "2026-12-19 18:00:00+00:00",
+      "predicted_energy_next_hour": 0.03,
+      "target_energy_next_hour": 0.0
+    },
+    {
+      "date": "2026-12-19 19:00:00+00:00",
+      "predicted_energy_next_hour": 0.08,
+      "target_energy_next_hour": 1.0
+    },
+    {
+      "date": "2026-12-19 20:00:00+00:00",
+      "predicted_energy_next_hour": 0.43,
+      "target_energy_next_hour": 1.0
+    },
+    {
+      "date": "2026-12-19 21:00:00+00:00",
+      "predicted_energy_next_hour": 0.75,
+      "target_energy_next_hour": 1.0
+    }
+  ],
+  "forecast": [
     {
       "date": "2026-12-13 10:00:00+00:00",
       "predicted_energy_next_hour": 0.99,
@@ -912,22 +852,22 @@
     },
     {
       "date": "2026-12-13 11:00:00+00:00",
-      "predicted_energy_next_hour": 0.94,
+      "predicted_energy_next_hour": 0.95,
       "target_energy_next_hour": 1.0
     },
     {
       "date": "2026-12-13 12:00:00+00:00",
-      "predicted_energy_next_hour": 1.0,
+      "predicted_energy_next_hour": 0.98,
       "target_energy_next_hour": 1.0
     },
     {
       "date": "2026-12-13 13:00:00+00:00",
-      "predicted_energy_next_hour": 1.0,
+      "predicted_energy_next_hour": 0.98,
       "target_energy_next_hour": 1.0
     },
     {
       "date": "2026-12-13 14:00:00+00:00",
-      "predicted_energy_next_hour": 1.0,
+      "predicted_energy_next_hour": 0.98,
       "target_energy_next_hour": 1.0
     },
     {
@@ -942,107 +882,167 @@
     },
     {
       "date": "2026-12-13 17:00:00+00:00",
-      "predicted_energy_next_hour": 0.848305725906595,
-      "target_energy_next_hour": 0.34491160027527556
+      "predicted_energy_next_hour": 0.8851861406429868,
+      "target_energy_next_hour": 0.8860102624734397
     },
     {
       "date": "2026-12-13 18:00:00+00:00",
-      "predicted_energy_next_hour": 0.5700754050650592,
-      "target_energy_next_hour": 0.02336335004565395
+      "predicted_energy_next_hour": 0.7889801402734845,
+      "target_energy_next_hour": 0.20828191666809204
     },
     {
       "date": "2026-12-13 19:00:00+00:00",
-      "predicted_energy_next_hour": 0.3365620295451264,
-      "target_energy_next_hour": 0.013879745163218117
+      "predicted_energy_next_hour": 0.49061519895100736,
+      "target_energy_next_hour": 0.10175265108679665
     },
     {
       "date": "2026-12-13 20:00:00+00:00",
-      "predicted_energy_next_hour": 0.3008320075033762,
-      "target_energy_next_hour": 0.0009849276986136342
+      "predicted_energy_next_hour": 0.4780436933663318,
+      "target_energy_next_hour": 0.03473802155912515
     },
     {
       "date": "2026-12-13 21:00:00+00:00",
-      "predicted_energy_next_hour": 0.2540623461412332,
+      "predicted_energy_next_hour": 0.29868025456529834,
+      "target_energy_next_hour": 0.014226311889169667
+    },
+    {
+      "date": "2026-12-13 22:00:00+00:00",
+      "predicted_energy_next_hour": 0.2990953792805133,
       "target_energy_next_hour": 0.0
+    },
+    {
+      "date": "2026-12-13 23:00:00+00:00",
+      "predicted_energy_next_hour": 0.3140926627535476,
+      "target_energy_next_hour": 0.0
+    },
+    {
+      "date": "2026-12-14 00:00:00+00:00",
+      "predicted_energy_next_hour": 0.15582365721096292,
+      "target_energy_next_hour": 3.591053627539246e-07
+    },
+    {
+      "date": "2026-12-14 01:00:00+00:00",
+      "predicted_energy_next_hour": 0.1362846904274594,
+      "target_energy_next_hour": 0.013368331078185467
+    },
+    {
+      "date": "2026-12-14 02:00:00+00:00",
+      "predicted_energy_next_hour": 0.12603063664273198,
+      "target_energy_next_hour": 0.016462978624318253
+    },
+    {
+      "date": "2026-12-14 03:00:00+00:00",
+      "predicted_energy_next_hour": 0.1311496015716079,
+      "target_energy_next_hour": 0.06434841702394808
+    },
+    {
+      "date": "2026-12-14 04:00:00+00:00",
+      "predicted_energy_next_hour": 0.27472037666697063,
+      "target_energy_next_hour": 0.24139550969085574
+    },
+    {
+      "date": "2026-12-14 05:00:00+00:00",
+      "predicted_energy_next_hour": 0.679368687703428,
+      "target_energy_next_hour": 0.4481338447769564
+    },
+    {
+      "date": "2026-12-14 06:00:00+00:00",
+      "predicted_energy_next_hour": 0.6389959087826721,
+      "target_energy_next_hour": 1.0
+    },
+    {
+      "date": "2026-12-14 07:00:00+00:00",
+      "predicted_energy_next_hour": 0.8586637790574266,
+      "target_energy_next_hour": 1.0
+    },
+    {
+      "date": "2026-12-14 08:00:00+00:00",
+      "predicted_energy_next_hour": 0.9709688894808822,
+      "target_energy_next_hour": 1.0
+    },
+    {
+      "date": "2026-12-14 09:00:00+00:00",
+      "predicted_energy_next_hour": 0.9961937778961765,
+      "target_energy_next_hour": 1.0
     }
   ],
-  "wind_speed": 8.603838,
+  "wind_speed": 20.937277,
   "feature_importance": [
     {
       "feature": "wind_speed_80m",
-      "importance": 0.4081293986
+      "importance": 0.4117801689
     },
     {
       "feature": "wind_speed_80m_cubed",
-      "importance": 0.3288168189
+      "importance": 0.3318368399
     },
     {
       "feature": "wind_speed_80m_lag_1",
-      "importance": 0.0295891848
-    },
-    {
-      "feature": "surface_pressure",
-      "importance": 0.0252100446
-    },
-    {
-      "feature": "wind_speed_80m_roll_6",
-      "importance": 0.020988482
-    },
-    {
-      "feature": "wind_speed_80m_lag_24",
-      "importance": 0.0205874949
-    },
-    {
-      "feature": "wind_direction_80m",
-      "importance": 0.0203420959
+      "importance": 0.028575467
     },
     {
       "feature": "wind_speed_80m_roll_3",
-      "importance": 0.0203106791
+      "importance": 0.0226091248
+    },
+    {
+      "feature": "surface_pressure",
+      "importance": 0.0211099549
+    },
+    {
+      "feature": "wind_speed_80m_roll_6",
+      "importance": 0.0209297365
+    },
+    {
+      "feature": "wind_direction_80m",
+      "importance": 0.0201438986
+    },
+    {
+      "feature": "wind_speed_80m_lag_24",
+      "importance": 0.0197764339
     },
     {
       "feature": "wind_speed_80m_lag_2",
-      "importance": 0.019195957
+      "importance": 0.0191521948
     },
     {
       "feature": "wind_speed_80m_lag_3",
-      "importance": 0.0187505423
+      "importance": 0.0179824558
     },
     {
       "feature": "hour",
-      "importance": 0.0146880259
+      "importance": 0.0148348477
     },
     {
       "feature": "wind_gusts_10m",
-      "importance": 0.013767735
+      "importance": 0.0138499957
     },
     {
       "feature": "temp_wind_interaction",
-      "importance": 0.0134258744
+      "importance": 0.0133053695
     },
     {
       "feature": "relative_humidity_2m",
-      "importance": 0.0119811166
+      "importance": 0.010784854
     },
     {
       "feature": "temperature_2m",
-      "importance": 0.0109046576
+      "importance": 0.0103901435
     },
     {
       "feature": "cloud_cover",
-      "importance": 0.0104394911
+      "importance": 0.009861205
     },
     {
       "feature": "day_of_week",
-      "importance": 0.007079894
+      "importance": 0.0065410065
     },
     {
       "feature": "precipitation",
-      "importance": 0.0040693663
+      "importance": 0.004280037
     },
     {
       "feature": "month",
-      "importance": 0.0017231408
+      "importance": 0.002256266
     }
   ]
 }
